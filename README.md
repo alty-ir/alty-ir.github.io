@@ -214,8 +214,8 @@ This project is open source and available under the MIT License.
 
 ## Contact
 
-- **Website**: [alitabesh.dev](https://alitabesh.dev)
-- **Email**: [hi@alitabesh.dev](mailto:hi@alitabesh.dev)
+- **Website**: [ali-tabesh.tech](https://ali-tabesh.tech)
+- **Email**: [hi@ali-tabesh.tech](mailto:hi@ali-tabesh.tech)
 - **GitHub**: [@alty-ir](https://github.com/alty-ir)
 - **LinkedIn**: [alitabesh](https://linkedin.com/in/alitabesh)
 

@@ -12,7 +12,7 @@
     "blog",
     "static-site"
   ],
-  "author": "Ali TabeshPour <hi@alitabesh.dev>",
+  "author": "Ali TabeshPour <hi@ali-tabesh.tech>",
   "license": "MIT",
   "dependencies": {
     "marked": "^11.0.0"
