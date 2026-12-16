@@ -99,12 +99,12 @@ function createHTMLTemplate(title, description, content, canonical = '') {
     ║  Specializing in .NET Core, Node.js, and modern web technologies                                    ║
     ║                                                                                                      ║
     ║  📧 Want to work together? Let's talk!                                                              ║
-    ║  Email: hi@alitabesh.dev                                                                            ║
+    ║  Email: hi@ali-tabesh.tech                                                                            ║
     ║                                                                                                      ║
     ║  🔗 Find me online:                                                                                 ║
     ║  GitHub:   https://github.com/alty-ir                                                               ║
     ║  LinkedIn: https://linkedin.com/in/alitabesh                                                        ║
-    ║  Website:  https://alitabesh.dev                                                                    ║
+    ║  Website:  https://ali-tabesh.tech                                                                    ║
     ║                                                                                                      ║
     ║  ⭐ Like what you see? This site is open source!                                                    ║
     ║  https://github.com/alty-ir/alty-ir.github.io                                                       ║
@@ -129,11 +129,11 @@ function createHTMLTemplate(title, description, content, canonical = '') {
     
     <!-- Open Graph / Facebook Meta Tags -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://alitabesh.dev${canonical}">
+    <meta property="og:url" content="https://ali-tabesh.tech${canonical}">
     <meta property="og:site_name" content="Ali TabeshPour">
     <meta property="og:title" content="${title}">
     <meta property="og:description" content="${description}">
-    <meta property="og:image" content="https://alitabesh.dev/icon/apple-icon-180x180.png">
+    <meta property="og:image" content="https://ali-tabesh.tech/icon/apple-icon-180x180.png">
     <meta property="og:locale" content="en_US">
     
     <!-- Twitter Card Meta Tags -->
@@ -142,10 +142,10 @@ function createHTMLTemplate(title, description, content, canonical = '') {
     <meta name="twitter:creator" content="@alty_ir">
     <meta name="twitter:title" content="${title}">
     <meta name="twitter:description" content="${description}">
-    <meta name="twitter:image" content="https://alitabesh.dev/icon/android-icon-192x192.png">
+    <meta name="twitter:image" content="https://ali-tabesh.tech/icon/android-icon-192x192.png">
     
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://alitabesh.dev${canonical}">
+    <link rel="canonical" href="https://ali-tabesh.tech${canonical}">
     
     <!-- Additional SEO -->
     <meta name="theme-color" content="#60a5fa">
@@ -233,12 +233,12 @@ function createHTMLTemplate(title, description, content, canonical = '') {
         console.log('%cSpecializing in .NET Core, Node.js, and modern web technologies', 'font-size: 12px; color: #9ca3af;');
         console.log('');
         console.log('%c📧 Want to work together? Let\\'s talk!', 'font-size: 12px; font-weight: bold;');
-        console.log('%cEmail: hi@alitabesh.dev', 'font-size: 12px; color: #60a5fa; font-weight: bold;');
+        console.log('%cEmail: hi@ali-tabesh.tech', 'font-size: 12px; color: #60a5fa; font-weight: bold;');
         console.log('');
         console.log('%c🔗 Find me online:', 'font-size: 12px;');
         console.log('%cGitHub:   https://github.com/alty-ir', 'font-size: 11px; color: #9ca3af;');
         console.log('%cLinkedIn: https://linkedin.com/in/alitabesh', 'font-size: 11px; color: #9ca3af;');
-        console.log('%cWebsite:  https://alitabesh.dev', 'font-size: 11px; color: #9ca3af;');
+        console.log('%cWebsite:  https://ali-tabesh.tech', 'font-size: 11px; color: #9ca3af;');
         console.log('');
         console.log('%c⭐ Like what you see? This site is open source!', 'font-size: 12px;');
         console.log('%chttps://github.com/alty-ir/alty-ir.github.io', 'font-size: 11px; color: #60a5fa;');

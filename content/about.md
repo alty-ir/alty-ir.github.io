@@ -1,12 +1,12 @@
 ---
 title: Ali TabeshPour - Backend Software Engineer | .NET Core & Node.js Expert
-description: Backend Software Engineer with 8+ years of experience in .NET Core, Node.js, and modern web technologies. Specializing in microservices, scalable systems, and AI integration. Based in Italy.
+description: Backend Software Engineer with 4+ years of experience in .NET Core, Node.js, and modern web technologies. Specializing in microservices, scalable systems, and AI integration. Based in Italy.
 author: Ali TabeshPour
 ---
 
 ## Backend Software Engineer
 
-Backend Software Engineer with 8+ years of experience specializing in .NET Core, Node.js, and modern web technologies. Proven track record of architecting microservices, building scalable applications serving 100,000+ users, leading development teams of 5+, and delivering high-performance, AI-integrated solutions.
+Backend Software Engineer with 4+ years of experience specializing in .NET Core, Node.js, and modern web technologies. Proven track record of architecting microservices, building scalable applications serving 100,000+ users, leading development teams of 5+, and delivering high-performance, AI-integrated solutions.
 
 Currently based in Italy, I bring a strong background in developing robust backend systems, RESTful APIs, and cloud-based solutions. I'm passionate about clean architecture, scalable systems, and solving complex technical challenges.
 
@@ -26,7 +26,7 @@ Currently based in Italy, I bring a strong background in developing robust backe
 
 ### Get in Touch
 
-- **Email**: [hi@alitabesh.dev](mailto:hi@alitabesh.dev)
+- **Email**: [hi@ali-tabesh.tech](mailto:hi@ali-tabesh.tech)
 - **GitHub**: [alty-ir](https://github.com/alty-ir)
 - **LinkedIn**: [alitabesh](https://linkedin.com/in/alitabesh)
 - **Telegram**: [@alty_ir](https://t.me/alty_ir)
